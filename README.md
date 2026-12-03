@@ -42,6 +42,7 @@ curl https://raw.githubusercontent.com/Cammy43/lilac-dots/refs/heads/main/instal
 - [X] Debian
 - [ ] Ubuntu
 - [X] Arch
+- [ ] Fedora
 - [ ] Nix
 - [ ] Void
 
