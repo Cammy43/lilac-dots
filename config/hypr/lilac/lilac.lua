@@ -62,7 +62,7 @@ end
 local function lilacPM_reset()
     debugOut("Setting up lilacPM", "none");
     io.popen("killall batCheck"); -- use popen so the system waits for the processes to be killed
-        io.popen("killall hypridle");
+    io.popen("killall hypridle");
     writeFile(basePath .. "lilac/kv/lilacPM/prof_on_charge", power_profile_while_charging);
     writeFile(basePath .. "lilac/kv/lilacPM/prof_on_bat", power_profile_on_battery);
     writeFile(basePath .. "lilac/kv/lilacPM/prof_on_low", power_profile_on_low_battery);
@@ -77,9 +77,10 @@ end
 
 local function kv_reset()
     debugOut("Resetting kv", "none");
-    
+
     -- writeFile(basePath .. "lilac/kv/" .. username);
     writeFile(basePath .. "lilac/kv/username", username);
+
     debugOut("Reset kv", "ok");
 end
 
@@ -110,9 +111,9 @@ function setupGui(force)
     sleep(0.1);
     if isSetupComplete() == "0" or force then
         io.popen("killall noctalia");
-        
+
         sleep(0.2);
-        
+
         writeFile(basePath .. "lilac/kv/setupcomplete", "1");
         sleep(0.5);
         hl.exec_cmd("noctalia");
@@ -121,9 +122,8 @@ function setupGui(force)
         setupComplete = true;
     else
         debugOut("Shell is already loaded, Reloading config.", "warn");
-
     end
-    
+
     debugOut("Setup shell", "ok");
 end
 
@@ -171,9 +171,9 @@ function startLilac() -- starts essential lilac processes and loads configs
         writeFile(basePath .. "lilac/kv/gamingmode/state", "0");
         io.popen(basePath .. "lilac/gamingMode " .. basePath .. " 1");
         debugOut("Reset Game Mode", "ok");
-        setupGui();
+        setupGui(true);
         kv_reset();
-        if laptop then 
+        if laptop then
             lilacPM_reset();
         end
     else
@@ -184,6 +184,7 @@ function startLilac() -- starts essential lilac processes and loads configs
 end
 
 debugOut("Starting!");
+coldstart = false;
 
 setupVars();
 hl.on("hyprland.start", function()
@@ -193,10 +194,14 @@ hl.on("hyprland.start", function()
     setupComplete = false;
     writeFile(basePath .. "lilac/kv/setupcomplete", "0");
     coldstart = true;
+
+    --set lockstate to false
+    hl.exec_cmd(basePath .. "lilac/lilacPM/lockState " .. basePath .. " 0");
     startLilac();
-    coldstart = false
+    
     debugOut("hyprland.start");
 end)
 
 kv_load();
 setupGui();
+coldstart = false;
