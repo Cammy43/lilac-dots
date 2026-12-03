@@ -430,7 +430,7 @@ hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), {
 })
 
 
-hl.bind(mainMod .. "+L", hl.dsp.exec_cmd("hyprlock"), {
+hl.bind(mainMod .. "+ L", hl.dsp.exec_cmd("noctalia msg session lock"), {
     locked = true
 })
 
@@ -491,9 +491,9 @@ end;
 -- For Noctalia Color templates
 
 -- Start lock screen
-hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("notify-send 'Not implemented' -a 'lilac::gesture::lock():"), { -- todo
-    locked = true
-})
+ --hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("notify-send 'Not implemented' -a 'lilac::gesture::lock():"), { -- todo
+--    locked = false
+--})
 
 if hl_isLaptop then
     hl.bind("switch:on:Lid Switch", hl.dsp.exec_cmd(basePath .. "lilac/lockstate 1"), {
