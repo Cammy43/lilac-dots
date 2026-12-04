@@ -15,7 +15,7 @@ order = [ "left", "controlpanel" ]
     capsule_border_width = 1.5
     capsule_fill = "primary_container"
     capsule_foreground = "on_primary_container"
-    capsule_opacity = 0.8499999810010195
+    capsule_opacity = 0.8999999798834324
     capsule_padding = 4.0
     capsule_thickness = 0.9999999813735485
     center = [ "media", "group:g1", "caffeine", "wallpaper", "notifications" ]
@@ -24,10 +24,10 @@ order = [ "left", "controlpanel" ]
     font_family = "JetBrains Mono ExtraBold"
     font_scale = 0.8499999884516001
     margin_edge = 4
-    margin_ends = "32%"
+    margin_ends = "30%"
     padding = 0
     panel_overlap = 0
-    radius = 0
+    radius = 80
     reserve_space = false
     scale = 1.250000011175871
     shadow = false
@@ -52,7 +52,7 @@ order = [ "left", "controlpanel" ]
         foreground = "on_primary_container"
         id = "g1"
         members = [ "cpu", "ram" ]
-        opacity = 0.8500000238418579
+        opacity = 0.8999999761581421
         padding = 6.0
 
     [bar.left]
@@ -124,7 +124,7 @@ widget_order = [ "desktop-widget-0000000000000003" ]
     [desktop_widgets.widget.desktop-widget-0000000000000003]
     box_height = 224.0
     box_width = 1920.0
-    cx = 720.0001220703125
+    cx = 720.0001831054688
     cy = 729.0001220703125
     output = "eDP-1"
     placement_height = 810.0
@@ -320,7 +320,7 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
     box_height = 70.0
     box_width = 384.0
-    cx = 720.0001831054688
+    cx = 720.0003051757812
     cy = 436.5
     output = "eDP-1"
     placement_height = 810.0
@@ -349,8 +349,8 @@ widget_order = [
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000004]
     box_height = 192.0
     box_width = 1920.0
-    cx = 720.0001220703125
-    cy = 741.0000610351562
+    cx = 720.0001831054688
+    cy = 741.000244140625
     output = "eDP-1"
     placement_height = 810.0
     placement_width = 1440.0
@@ -370,8 +370,8 @@ widget_order = [
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000006]
     box_height = 160.0
     box_width = 384.0
-    cx = 720.0001831054688
-    cy = 549.0001220703125
+    cx = 720.0003051757812
+    cy = 549.0001831054688
     output = "eDP-1"
     placement_height = 810.0
     placement_width = 1440.0
@@ -387,8 +387,8 @@ widget_order = [
     [lockscreen_widgets.widget.lockscreen-widget-000000000000000a]
     box_height = 224.0
     box_width = 576.0
-    cx = 706.1995849609375
-    cy = 203.40000915527344
+    cx = 706.19970703125
+    cy = 203.4000244140625
     output = "eDP-1"
     placement_height = 810.0
     placement_width = 1440.0
@@ -410,8 +410,8 @@ widget_order = [
     [lockscreen_widgets.widget.lockscreen-widget-000000000000000b]
     box_height = 80.0
     box_width = 480.0
-    cx = 720.0001831054688
-    cy = 340.2001037597656
+    cx = 720.0003051757812
+    cy = 340.20013427734375
     output = "eDP-1"
     placement_height = 810.0
     placement_width = 1440.0
@@ -571,13 +571,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cameronv/.config/hypr/wallpapers/macos-monterey-dark.jpg"
+    path = "/home/cameronv/.config/hypr/wallpapers/macos-sierra.jpg"
 
     [wallpaper.last]
-    path = "/home/cameronv/.config/hypr/wallpapers/macos-monterey-dark.jpg"
+    path = "/home/cameronv/.config/hypr/wallpapers/macos-sierra.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cameronv/.config/hypr/wallpapers/macos-monterey-dark.jpg"
+    path = "/home/cameronv/.config/hypr/wallpapers/macos-sierra.jpg"
 
 [widget.active_window]
 capsule = true
