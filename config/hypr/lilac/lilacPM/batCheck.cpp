@@ -43,7 +43,7 @@ int main(int argc, char *argv[])
 	username = argv[1];
 	signal(SIGINT, sigintExit);
 	basePath = "/home/" + username + "/.config/hypr/";
-	string tmp = "/usr/bin/luajit " + basePath + "lilac/lilacPM/batCheck.lua " + username;
+	string tmp = "/usr/bin/lua " + basePath + "lilac/lilacPM/batCheck.lua " + username;
 	const char *cmd = tmp.c_str();
 	cout << cmd << endl;
 	while (true)
